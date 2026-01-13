@@ -1,0 +1,18 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.8449972360420122,
+    "precision": 0.734375,
+    "recall": 0.5869759143621767,
+    "f1": 0.6524541398116014,
+    "roc_auc": 0.9020240257125373,
+    "confusion_matrix_png": "outputs\\confusion_matrix_logistic_regression.png"
+  },
+  "random_forest": {
+    "accuracy": 0.8518518518518519,
+    "precision": 0.7391304347826086,
+    "recall": 0.6217662801070473,
+    "f1": 0.6753875968992248,
+    "roc_auc": 0.90469666724931,
+    "confusion_matrix_png": "outputs\\confusion_matrix_random_forest.png"
+  }
+}
